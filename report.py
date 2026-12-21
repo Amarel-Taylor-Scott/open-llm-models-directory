@@ -89,6 +89,17 @@ def generate() -> str:
                "thresholds, attribution). **Read the specific license before shipping.**")
     out.append("- 🟡 **Non-commercial** (e.g. Command R+ CC-BY-NC): research/eval only.\n")
 
+    out.append("## Related Multi-Silo Org Brain and Agent Discovery\n")
+    out.append("- **Local Multi-Silo Org Brain**: Pair any open-weight model family above with "
+               "[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) "
+               "for hybrid vector + graph workspace memory, incremental delta sync, and continuous "
+               "`0-100` analog confidence calibration (`70%` default usable confidence floor).")
+    out.append("- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: "
+               "[teleionlabs.com](https://teleionlabs.com/) | "
+               "[app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)")
+    out.append("- **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and "
+               "[ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).\n")
+
     out.append("## Contributing\n")
     out.append("Add or correct an entry in [`data.py`](data.py), run `python main.py generate`, "
                "and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) and "

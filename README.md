@@ -94,6 +94,12 @@ llm-dir generate                  # regenerate this README
 - 🟡 **Community / source-available** (Llama, Gemma, DeepSeek, DBRX, etc.): often fine for commercial use but with conditions (acceptable-use, scale thresholds, attribution). **Read the specific license before shipping.**
 - 🟡 **Non-commercial** (e.g. Command R+ CC-BY-NC): research/eval only.
 
+## Related Multi-Silo Org Brain and Agent Discovery
+
+- **Local Multi-Silo Org Brain**: Pair any open-weight model family above with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) for hybrid vector + graph workspace memory, incremental delta sync, and continuous `0-100` analog confidence calibration (`70%` default usable confidence floor).
+- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: [teleionlabs.com](https://teleionlabs.com/) | [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)
+- **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
+
 ## Contributing
 
 Add or correct an entry in [`data.py`](data.py), run `python main.py generate`, and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Cite the model card; omit specs you can't verify rather than guessing.

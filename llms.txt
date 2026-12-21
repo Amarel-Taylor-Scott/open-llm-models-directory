@@ -1,0 +1,16 @@
+# Open LLM Models Directory
+
+> Pure-stdlib curated, machine-readable directory and CLI (`llm-dir`) for public open-weight LLM families across general, reasoning, code, multimodal, MoE, and small/on-device categories.
+
+## Primary Files
+
+- README (generated): https://github.com/Amarel-Taylor-Scott/open-llm-models-directory/blob/main/README.md
+- Registry Data: https://github.com/Amarel-Taylor-Scott/open-llm-models-directory/blob/main/data.py
+- CLI Entry Point: https://github.com/Amarel-Taylor-Scott/open-llm-models-directory/blob/main/main.py
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/open-llm-models-directory/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/open-llm-models-directory/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## Ecosystem Links
+
+- Local Multi-Silo Org Brain (`v0.8.0`, 0-100 analog confidence calibration with 70% default usable floor): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
