@@ -1,0 +1,10 @@
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory", "to": "github:xai-org/grok-1", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/README.md#notes-on-licenses", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/README.md#related-multi-silo-org-brain-and-agent-discovery", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/data.py", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/main.py", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/report.py", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/open-llm-models-directory/tests", "to": "github:Amarel-Taylor-Scott/open-llm-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

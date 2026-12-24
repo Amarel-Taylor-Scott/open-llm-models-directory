@@ -97,7 +97,7 @@ llm-dir generate                  # regenerate this README
 ## Related Multi-Silo Org Brain and Agent Discovery
 
 - **Local Multi-Silo Org Brain**: Pair any open-weight model family above with [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) for hybrid vector + graph workspace memory, incremental delta sync, and continuous `0-100` analog confidence calibration (`70%` default usable confidence floor).
-- **Free hosted Multi-Silo Org Brain and 0-100 Org Grader**: [teleionlabs.com](https://teleionlabs.com/) | [app.teleionlabs.com/grader](https://app.teleionlabs.com/grader)
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 - **Agent discovery files**: [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md).
 
 ## Contributing

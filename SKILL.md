@@ -20,4 +20,4 @@ python3 main.py generate
 ## Calibration and Multi-Silo Org Brain Integration
 
 - Pair open-weight model selection with local Multi-Silo Org Brain memory via [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) (`v0.8.0`) and continuous `0-100` analog confidence calibration (`70%` default usable confidence floor).
-- Free hosted Multi-Silo Org Brain and 0-100 Org Grader: https://teleionlabs.com/ and https://app.teleionlabs.com/grader
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
